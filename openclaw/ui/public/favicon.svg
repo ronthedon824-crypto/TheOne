@@ -1,0 +1,40 @@
+<svg viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="200" height="80" rx="6" fill="#050505"/>
+  <!-- Subtle scanline / border -->
+  <rect width="200" height="80" rx="6" fill="none" stroke="#00ff41" stroke-width="1.2" opacity="0.5"/>
+  <!-- Matrix rain drops (ambient) -->
+  <text x="8" y="18" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.25">01</text>
+  <text x="185" y="14" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.2">10</text>
+  <text x="5" y="70" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.2">10</text>
+  <text x="184" y="72" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.25">01</text>
+  <!-- Main "The One" text -->
+  <text
+    x="100" y="52"
+    text-anchor="middle"
+    font-family="'Share Tech Mono', 'Courier New', monospace"
+    font-weight="700"
+    font-size="34"
+    letter-spacing="3"
+    fill="#00ff41"
+    filter="url(#glow)"
+  >THE ONE</text>
+  <!-- Thin underline bar -->
+  <line x1="28" y1="60" x2="172" y2="60" stroke="#00ff41" stroke-width="0.8" opacity="0.4" filter="url(#softglow)"/>
+</svg>

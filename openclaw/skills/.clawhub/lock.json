@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "duckduckgo-search": {
+      "version": "1.0.0",
+      "installedAt": 1772324412978
+    },
+    "youtube-api-skill": {
+      "version": "1.0.3",
+      "installedAt": 1772324436470
+    },
+    "tube-summary": {
+      "version": "1.0.0",
+      "installedAt": 1772324473103
+    },
+    "coding": {
+      "version": "1.0.3",
+      "installedAt": 1772324696704
+    },
+    "git-essentials": {
+      "version": "1.0.0",
+      "installedAt": 1772324707745
+    },
+    "super-websearch-realtime": {
+      "version": "1.0.0",
+      "installedAt": 1772324801361
+    }
+  }
+}

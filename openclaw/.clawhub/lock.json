@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "skills": {
+    "windows-ui-automation": {
+      "version": "1.0.0",
+      "installedAt": 1772333251794
+    },
+    "desktop-control": {
+      "version": "1.0.0",
+      "installedAt": 1772333259248
+    },
+    "memory-manager": {
+      "version": "1.0.0",
+      "installedAt": 1772325389430
+    },
+    "filesystem": {
+      "version": "1.0.0",
+      "installedAt": 1772333268344
+    },
+    "openai-image-gen": {
+      "version": "1.0.1",
+      "installedAt": 1772325435258
+    },
+    "news-summary": {
+      "version": "1.0.1",
+      "installedAt": 1772325462229
+    },
+    "gemini-image-simple": {
+      "version": "1.1.0",
+      "installedAt": 1772325488227
+    },
+    "reddit-scraper": {
+      "version": "1.0.0",
+      "installedAt": 1772325519173
+    },
+    "crypto-stock-market-data": {
+      "version": "1.0.3",
+      "installedAt": 1772325537299
+    },
+    "system-info": {
+      "version": "1.0.0",
+      "installedAt": 1772333276041
+    },
+    "automation-workflows": {
+      "version": "0.1.0",
+      "installedAt": 1772325562977
+    },
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1772325575241
+    },
+    "webpage-screenshot": {
+      "version": "1.0.0",
+      "installedAt": 1772325608761
+    },
+    "calendar": {
+      "version": "1.0.0",
+      "installedAt": 1772325623648
+    },
+    "file-organizer-skill": {
+      "version": "1.0.0",
+      "installedAt": 1772325638853
+    }
+  }
+}
